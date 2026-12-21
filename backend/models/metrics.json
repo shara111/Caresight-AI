@@ -1,0 +1,92 @@
+{
+  "dataset": "UR Fall Detection, camera 0 (30 falls, 40 daily activities)",
+  "protocol": "nested 5-fold cross-validation grouped by video, 5 repeats",
+  "final_model": "logistic_regression",
+  "threshold": 0.9,
+  "sample_fps": 10,
+  "window_s": 1.5,
+  "features": [
+    "head_drop",
+    "shoulder_drop",
+    "hip_drop",
+    "head_speed",
+    "shoulder_speed",
+    "hip_speed",
+    "torso_angle_end",
+    "torso_angle_max",
+    "torso_angle_change",
+    "torso_angle_speed",
+    "body_ratio_end",
+    "body_ratio_change",
+    "height_end",
+    "height_loss",
+    "head_above_ankles_end"
+  ],
+  "cross_validation": {
+    "sensitivity": {
+      "mean": 0.94,
+      "min": 0.933,
+      "max": 0.967
+    },
+    "specificity": {
+      "mean": 0.925,
+      "min": 0.875,
+      "max": 0.95
+    },
+    "balanced_accuracy": {
+      "mean": 0.932,
+      "min": 0.904,
+      "max": 0.958
+    },
+    "early_alarms": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "window_roc_auc": {
+      "mean": 0.989,
+      "min": 0.979,
+      "max": 0.994
+    },
+    "window_average_precision": {
+      "mean": 0.941,
+      "min": 0.912,
+      "max": 0.963
+    },
+    "tp": {
+      "mean": 28.2,
+      "min": 28.0,
+      "max": 29.0
+    },
+    "fn": {
+      "mean": 1.8,
+      "min": 1.0,
+      "max": 2.0
+    },
+    "fp": {
+      "mean": 3.0,
+      "min": 2.0,
+      "max": 5.0
+    },
+    "tn": {
+      "mean": 37.0,
+      "min": 35.0,
+      "max": 38.0
+    },
+    "median_delay_after_impact_s": -0.17
+  },
+  "models_chosen_by_inner_loop": {
+    "logistic_regression": 23,
+    "random_forest": 2
+  },
+  "videos_misjudged": {
+    "fall-03": 5,
+    "adl-31": 5,
+    "adl-32": 5,
+    "fall-13": 3,
+    "adl-30": 3,
+    "adl-39": 1,
+    "fall-21": 1,
+    "adl-17": 1
+  }
+}

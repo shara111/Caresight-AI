@@ -27,3 +27,13 @@ server.log
 
 # Duplicate nested directory
 ai-models/ai-models/
+
+# Backend data and downloaded models
+backend/data/
+backend/models/*.task
+.pytest_cache/
+.ruff_cache/
+
+# Leftovers from the first prototype
+/ai-models/
+/server/
